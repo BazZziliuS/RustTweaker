@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+wheels/
+
+# Virtual env
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Temp
+*.log
+decompiled/
+extract_strings.py
